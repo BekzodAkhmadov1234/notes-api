@@ -1,0 +1,79 @@
+[
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440000",
+    "title": "Welcome to Notes API",
+    "content": "This is your first note. You can create, read, update, and delete notes using the REST API endpoints.",
+    "createdAt": "2025-12-18T10:00:00.000Z",
+    "updatedAt": "2025-12-18T10:00:00.000Z"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440002",
+    "title": "Development Tips",
+    "content": "Remember to test your API endpoints using tools like Postman or curl. Always validate input data before processing.",
+    "createdAt": "2025-12-18T10:30:00.000Z",
+    "updatedAt": "2025-12-18T10:30:00.000Z"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440003",
+    "title": "REST API Best Practices",
+    "content": "Follow RESTful conventions: use proper HTTP methods (GET, POST, PUT, DELETE), return appropriate status codes, and structure URLs logically. Always handle errors gracefully.",
+    "createdAt": "2025-12-18T11:00:00.000Z",
+    "updatedAt": "2025-12-18T11:00:00.000Z"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440004",
+    "title": "Data Validation",
+    "content": "Always validate user input on both client and server side. Use middleware for validation to keep controllers clean. Check for required fields, data types, and constraints.",
+    "createdAt": "2025-12-18T11:15:00.000Z",
+    "updatedAt": "2025-12-18T11:15:00.000Z"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440005",
+    "title": "Error Handling",
+    "content": "Implement centralized error handling middleware. Return consistent error response format. Log errors for debugging but don't expose sensitive information to clients.",
+    "createdAt": "2025-12-18T11:30:00.000Z",
+    "updatedAt": "2025-12-18T11:30:00.000Z"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440006",
+    "title": "Pagination",
+    "content": "For large datasets, implement pagination to improve performance and user experience. Include metadata like total count, current page, and total pages in the response.",
+    "createdAt": "2025-12-18T11:45:00.000Z",
+    "updatedAt": "2025-12-18T11:45:00.000Z"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440007",
+    "title": "TypeScript Benefits",
+    "content": "TypeScript provides type safety, better IDE support, and helps catch errors at compile time. Use interfaces for data structures and types for function parameters.",
+    "createdAt": "2025-12-18T12:00:00.000Z",
+    "updatedAt": "2025-12-18T12:00:00.000Z"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440008",
+    "title": "File System Operations",
+    "content": "When working with file system operations, always handle errors gracefully. Use synchronous methods for initialization and async methods for runtime operations when possible.",
+    "createdAt": "2025-12-18T12:15:00.000Z",
+    "updatedAt": "2025-12-18T12:15:00.000Z"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440009",
+    "title": "Code Organization",
+    "content": "Follow MVC pattern: separate concerns into models, views (or controllers), and services. Keep routes clean, controllers thin, and business logic in services.",
+    "createdAt": "2025-12-18T12:30:00.000Z",
+    "updatedAt": "2025-12-18T12:30:00.000Z"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-44665544000a",
+    "title": "Testing Strategy",
+    "content": "Write unit tests for services, integration tests for API endpoints, and end-to-end tests for critical flows. Aim for high code coverage but focus on meaningful tests.",
+    "createdAt": "2025-12-18T12:45:00.000Z",
+    "updatedAt": "2025-12-18T12:45:00.000Z"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-44665544000b",
+    "title": "API Documentation",
+    "content": "Document your API endpoints clearly. Include request/response examples, status codes, and error scenarios. Consider using tools like Swagger/OpenAPI for interactive documentation.",
+    "createdAt": "2025-12-18T13:00:00.000Z",
+    "updatedAt": "2025-12-18T13:00:00.000Z"
+  }
+]

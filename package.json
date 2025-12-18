@@ -1,0 +1,42 @@
+{
+  "name": "notes-api",
+  "version": "1.0.0",
+  "description": "REST API for managing notes",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc && copyfiles -u 1 \"src/data/**/*.json\" dist",
+    "start": "node dist/server.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "watch": "tsc --watch"
+  },
+  "keywords": [
+    "rest-api",
+    "express",
+    "typescript",
+    "notes"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.1",
+    "express-validator": "^7.3.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.25",
+    "@types/express-validator": "^2.20.33",
+    "@types/node": "^20.19.27",
+    "@types/uuid": "^9.0.1",
+    "copyfiles": "^2.4.1",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BekzodAkhmadov1234/notes-api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BekzodAkhmadov1234/notes-api/issues"
+  },
+  "homepage": "https://github.com/BekzodAkhmadov1234/notes-api#readme"
+}
