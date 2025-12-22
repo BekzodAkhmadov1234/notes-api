@@ -26,7 +26,7 @@ export class NoteController {
   getById = asyncHandler(async (req: Request, res: Response): Promise<void> => {
     const note = await this.noteService.getById(req.params.id);
     if (!note) {
-      res.status(404).json({ error: 'Note not found' });
+      res.status(404).json({ error: `Note with id ${req.params.id} not found` });
       return;
     }
     res.json(note);
@@ -42,7 +42,7 @@ export class NoteController {
     const { title, content } = req.body;
     const note = await this.noteService.update(req.params.id, title, content);
     if (!note) {
-      res.status(404).json({ error: 'Note not found' });
+      res.status(404).json({ error: `Note with id ${req.params.id} not found` });
       return;
     }
     res.json(note);
@@ -51,7 +51,7 @@ export class NoteController {
   delete = asyncHandler(async (req: Request, res: Response): Promise<void> => {
     const deleted = await this.noteService.delete(req.params.id);
     if (!deleted) {
-      res.status(404).json({ error: 'Note not found' });
+      res.status(404).json({ error: `Note with id ${req.params.id} not found` });
       return;
     }
     res.status(204).send();

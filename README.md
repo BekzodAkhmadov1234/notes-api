@@ -12,12 +12,57 @@ A RESTful API for managing notes built with Node.js, Express, and TypeScript. Th
 - ✅ **RESTful Design**: Follows REST API best practices
 - ✅ **TypeScript**: Full type safety and better code quality
 - ✅ **Data Persistence**: Stores data in JSON file
+- ✅ **API Documentation**: Interactive Swagger/OpenAPI documentation
 
 ## Base URL
 
 ```
 http://localhost:3000
 ```
+
+## API Documentation (Swagger)
+
+The API includes interactive Swagger/OpenAPI documentation that allows you to explore and test all endpoints directly from your browser.
+
+### Accessing Swagger UI
+
+Once the server is running, navigate to:
+
+```
+http://localhost:3000/api-docs
+```
+
+### Features
+
+- **Interactive API Explorer**: Browse all available endpoints organized by tags
+- **Try It Out**: Test endpoints directly from the browser with real requests
+- **Request/Response Examples**: See example request bodies and response formats
+- **Schema Definitions**: View detailed data models and validation rules
+- **Error Responses**: Understand all possible error responses for each endpoint
+
+### How to Use
+
+1. **Start the server**:
+   ```bash
+   npm run dev
+   ```
+
+2. **Open Swagger UI**:
+   - Navigate to `http://localhost:3000/api-docs` in your browser
+   - You'll see the interactive API documentation interface
+
+3. **Test an Endpoint**:
+   - Click on any endpoint to expand its details
+   - Click the **"Try it out"** button
+   - Fill in any required parameters or request body
+   - Click **"Execute"** to send the request
+   - View the response below
+
+4. **Explore Schemas**:
+   - Scroll down to the **Schemas** section at the bottom
+   - Click on any schema (e.g., `Note`, `CreateNoteRequest`) to see its structure
+
+The Swagger documentation is automatically generated from code annotations and stays in sync with the API implementation.
 
 ## API Endpoints
 
